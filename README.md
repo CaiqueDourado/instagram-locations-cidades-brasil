@@ -1,5 +1,9 @@
 # Instagram locations das cidades do Brasil · Instagram location pages for Brazilian cities
 
+[Leia em português](README.pt-BR.md)
+
+![Instagram location pages for Brazilian cities: 996 of 5,571 cities located and confirmed](docs/img/cover.png)
+
 **pt-BR:** A página de localização do Instagram de cada cidade brasileira, cidade por cidade: **996 de 5.571 cidades localizadas e confirmadas em 31/12/2026**, com identificador, endereço da página e endereço dos posts recentes (`/recent/`) de cada uma, chaveadas pelo código IBGE.
 **en:** The Instagram location page of every Brazilian city, city by city: **996 of 5,571 cities located and confirmed on 2026-12-31**, with the location id, the page URL and the recent-posts URL (`/recent/`) of each one, keyed by IBGE municipality code.
 
