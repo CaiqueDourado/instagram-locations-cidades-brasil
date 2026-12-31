@@ -209,7 +209,7 @@ A correction enters after the same confirmation as the method: page opened, cate
 
 ## License
 
-All rights reserved until the author chooses a license. Reading and referencing are welcome; to use this dataset in another project, talk to the author. When a license is chosen, it will be recorded here and will apply from that date on.
+Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it, including commercially, with attribution to Caique Dourado and a link to this repository. Code and documentation: MIT, see [LICENSE](LICENSE).
 
 ## Author
 
