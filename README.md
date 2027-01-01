@@ -2,12 +2,12 @@
 
 [Leia em português](README.pt-BR.md)
 
-![Instagram location pages for Brazilian cities: 1.090 of 5,571 cities located and confirmed](docs/img/cover.png)
+![Instagram location pages for Brazilian cities: 1.110 of 5,571 cities located and confirmed](docs/img/cover.png)
 
-**pt-BR:** A página de localização do Instagram de cada cidade brasileira, cidade por cidade: **1.090 de 5.571 cidades localizadas e confirmadas em 01/01/2027**, com identificador, endereço da página e endereço dos posts recentes (`/recent/`) de cada uma, chaveadas pelo código IBGE.
-**en:** The Instagram location page of every Brazilian city, city by city: **1.090 of 5,571 cities located and confirmed on 2027-01-01**, with the location id, the page URL and the recent-posts URL (`/recent/`) of each one, keyed by IBGE municipality code.
+**pt-BR:** A página de localização do Instagram de cada cidade brasileira, cidade por cidade: **1.110 de 5.571 cidades localizadas e confirmadas em 01/01/2027**, com identificador, endereço da página e endereço dos posts recentes (`/recent/`) de cada uma, chaveadas pelo código IBGE.
+**en:** The Instagram location page of every Brazilian city, city by city: **1.110 of 5,571 cities located and confirmed on 2027-01-01**, with the location id, the page URL and the recent-posts URL (`/recent/`) of each one, keyed by IBGE municipality code.
 
-The denominator is always **5,571**: the 5,569 municipalities of IBGE, plus Brasília/DF and Fernando de Noronha. The other **4.519** rows are in the file as `não localizada` (not located yet) and are being filled in continuous updates, largest cities first. A count without a denominator is worth nothing; here every count says *located of 5,571, on which date*.
+The denominator is always **5,571**: the 5,569 municipalities of IBGE, plus Brasília/DF and Fernando de Noronha. The other **4.461** rows are in the file as `não localizada` (not located yet) and are being filled in continuous updates, largest cities first. A count without a denominator is worth nothing; here every count says *located of 5,571, on which date*.
 
 ```text
 Irecê, BA        https://www.instagram.com/explore/locations/236153902/irece-bahia-brazil/recent/
@@ -26,18 +26,18 @@ Brasília, DF     https://www.instagram.com/explore/locations/112060958820146/re
 
 | State (`estado`) | Rows | Meaning |
 |---|---:|---|
-| `localizada` | 1.090 | location page found **and confirmed** as category **City**, name and state checked |
-| `não localizada` | 4.519 | not found and confirmed yet — never "does not exist", never an invented zero |
+| `localizada` | 1.110 | location page found **and confirmed** as category **City**, name and state checked |
+| `não localizada` | 4.461 | not found and confirmed yet — never "does not exist", never an invented zero |
 
 ## Preview
 
 | cidade | uf | codigo_ibge | instagram_location_id | slug | posts | estado |
 |---|---|---:|---|---|---|---|
-| Irecê | BA | 104 | 236153902 | `irece-bahia-brazil` | 1,3 mi | localizada |
-| Salvador | BA | 104 | 111386048885164 | | 21,9 mi | localizada |
-| São Paulo | SP | 184 | 112047398814697 | | 110 mi | localizada |
-| Brasília | DF | 1 | 112060958820146 | | 13 mi | localizada |
-| Fernando de Noronha | PE | 58 | | | | não localizada |
+| Irecê | BA | 2914604 | 236153902 | `irece-bahia-brazil` | 1,3 mi | localizada |
+| Salvador | BA | 2927408 | 111386048885164 |  | 21,9 mi | localizada |
+| São Paulo | SP | 3550308 | 112047398814697 |  | 110 mi | localizada |
+| Brasília | DF | 5300108 | 112060958820146 |  | 13 mi | localizada |
+| Fernando de Noronha | PE | 2605459 |  |  |  | não localizada |
 
 A `não localizada` row has the Instagram columns empty. Empty means "not found and confirmed by the method below", including a city whose search was blocked in that round. It is information with a date (`data_conferencia`), not a hole in the table.
 
@@ -90,7 +90,7 @@ with open("cidades.csv", encoding="utf-8") as f:
     cidades = list(csv.DictReader(f))
 
 localizadas = [c for c in cidades if c["estado"] == "localizada"]
-print(len(localizadas), "of", len(cidades))          # 1.090 of 5571, on 2027-01-01
+print(len(localizadas), "of", len(cidades))          # 1.110 of 5571, on 2027-01-01
 
 # every located city in Bahia, ready to collect, IBGE code as the key
 ba = {c["codigo_ibge"]: c["url_recentes"] for c in localizadas if c["uf"] == "BA"}
@@ -134,7 +134,7 @@ flowchart TD
   F --> G{"Category City, and name<br/>matches municipality<br/>and state?"}
   G -- "no: store, neighbourhood<br/>or specific place" --> E
   G -- yes --> H["Write the row<br/>id, slug, url,<br/>url_recentes, posts, date"]
-  H --> I["estado = localizada<br/>1.090 of 5,571 on 2027-01-01"]
+  H --> I["estado = localizada<br/>1.110 of 5,571 on 2027-01-01"]
   C --> J{"Block or captcha<br/>on the search?"}
   J -- yes --> K["Stop the round at once<br/>never solve captcha<br/>never insist<br/>retry in a later round"]
   K --> B
@@ -169,25 +169,25 @@ Counted from the published `cidades.csv`, located over the total cities of each 
 | UF | Located | Total | UF | Located | Total |
 |---|---:|---:|---|---:|---:|
 | AC | 5 | 22 | PB | 19 | 223 |
-| AL | 31 | 102 | PE | 58 | 185 |
+| AL | 31 | 102 | PE | 59 | 185 |
 | AM | 21 | 62 | PI | 15 | 224 |
-| AP | 3 | 16 | PR | 59 | 399 |
-| BA | 104 | 417 | RJ | 48 | 92 |
-| CE | 57 | 184 | RN | 17 | 167 |
-| DF | 1 | 1 | RO | 11 | 52 |
-| ES | 18 | 78 | RR | 2 | 15 |
+| AP | 3 | 16 | PR | 61 | 399 |
+| BA | 104 | 417 | RJ | 50 | 92 |
+| CE | 58 | 184 | RN | 17 | 167 |
+| DF | 1 | 1 | RO | 12 | 52 |
+| ES | 21 | 78 | RR | 2 | 15 |
 | GO | 42 | 246 | RS | 66 | 497 |
-| MA | 45 | 217 | SC | 47 | 295 |
-| MG | 111 | 853 | SE | 13 | 75 |
-| MS | 15 | 79 | SP | 184 | 645 |
+| MA | 47 | 217 | SC | 47 | 295 |
+| MG | 112 | 853 | SE | 13 | 75 |
+| MS | 16 | 79 | SP | 188 | 645 |
 | MT | 21 | 142 | TO | 7 | 139 |
-| PA | 70 | 144 | **Brazil** | **1.090** | **5,571** |
+| PA | 72 | 144 | **Brazil** | **1.110** | **5,571** |
 
 Capitals and larger cities entered first, so a state with a large capital tends to have higher proportional coverage at this stage. The queue continues by population until all 5,571 close.
 
 ## Limits
 
-- **The list is incomplete:** 1.090 of 5,571 on 2027-01-01 (19.5%), growing in continuous updates. Using it today means using the largest cities first, not a random 19.5%.
+- **The list is incomplete:** 1.110 of 5,571 on 2027-01-01 (19.9%), growing in continuous updates. Using it today means using the largest cities first, not a random 19.9%.
 - **`não localizada` is not "does not exist".** It is "not found and confirmed by the method above yet", including a city whose search was blocked that round.
 - **Post counts are a snapshot.** `posts` is the number shown on the page on the check date, in the page's own format; it changes over time and is empty where it was not read.
 - **Instagram can change the page.** Renaming, merging or removing a location is the platform's decision; check the URL before depending on it in production.
