@@ -22,6 +22,7 @@ Brasília, DF     https://www.instagram.com/explore/locations/112060958820146/re
 | Arquivo | Linhas | O que é |
 |---|---:|---|
 | `cidades.csv` | 5.571 | uma linha por cidade: `cidade`, `uf`, `codigo_ibge`, `instagram_location_id`, `slug`, `url`, `url_recentes`, `posts`, `estado`, `data_conferencia` |
+| `mundo.csv` | 1.000 | arquivo do mundo em construção, hoje 1 país (Nepal): `pais`, `nome`, `link_instagram`, `location_id`, `fonte`, `licenca_fonte`, `estado` |
 
 | Estado (`estado`) | Linhas | Significado |
 |---|---:|---|
@@ -209,6 +210,10 @@ Correção entra depois da mesma confirmação do método: página aberta, categ
 - [scrapladder](https://github.com/CaiqueDourado/scrapladder): buscar página web subindo uma escada de métodos, lembrando qual degrau funcionou em cada domínio; a mesma disciplina de "bloqueio é degrau, não conclusão".
 - [google-keywords-dataset](https://github.com/CaiqueDourado/google-keywords-dataset): 37.961.526 buscas do Google com volume, CPC e concorrência, agrupadas em padrões de busca, português brasileiro primeiro.
 - [fipe-ficha-tecnica-veiculos](https://github.com/CaiqueDourado/fipe-ficha-tecnica-veiculos): banco de veículos brasileiro, preços FIPE, especificações e quais peças servem.
+
+## Arquivo do mundo em construção
+
+O `mundo.csv` é o irmão mundial do `cidades.csv`, e **ainda não** é um dataset do mundo completo. A cobertura atual é de **1 país, o Nepal, com 1.000 links únicos de localização do Instagram**, importados em 01/01/2027 de [devsdenepal/navasarga](https://github.com/devsdenepal/navasarga), cujo dado é publicado sob a licença MIT (Copyright (c) 2025 Dev. Gautam Kumar); crédito ao projeto e ao autor. O arquivo da fonte tinha 1.904 linhas, das quais 904 eram links duplicados exatos, então a importação guarda cada local uma vez só. Essas linhas são locais, não só cidades, e estão marcadas em `estado` como importadas da fonte MIT e **ainda não confirmadas** no Instagram logado, diferente das linhas brasileiras. O Brasil continua no `cidades.csv`, com o denominador de 5.571 cidades.
 
 ## Licença
 

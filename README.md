@@ -23,6 +23,7 @@ Brasília, DF     https://www.instagram.com/explore/locations/112060958820146/re
 | File | Rows | What |
 |---|---:|---|
 | `cidades.csv` | 5,571 | one row per city: `cidade`, `uf`, `codigo_ibge`, `instagram_location_id`, `slug`, `url`, `url_recentes`, `posts`, `estado`, `data_conferencia` |
+| `mundo.csv` | 1,000 | world file under construction, currently 1 country (Nepal): `pais`, `nome`, `link_instagram`, `location_id`, `fonte`, `licenca_fonte`, `estado` |
 
 | State (`estado`) | Rows | Meaning |
 |---|---:|---|
@@ -210,6 +211,10 @@ A correction enters after the same confirmation as the method: page opened, cate
 - [scrapladder](https://github.com/CaiqueDourado/scrapladder): fetching a web page by climbing a ladder of methods, remembering which rung worked on each domain; the same "a block is a rung, not a conclusion" discipline.
 - [google-keywords-dataset](https://github.com/CaiqueDourado/google-keywords-dataset): 37,961,526 Google searches with volume, CPC and competition, grouped into search patterns, Brazilian Portuguese first.
 - [fipe-ficha-tecnica-veiculos](https://github.com/CaiqueDourado/fipe-ficha-tecnica-veiculos): Brazilian vehicle database, FIPE prices, specifications and which auto parts fit.
+
+## World file under construction
+
+`mundo.csv` is the world sibling of `cidades.csv`, and it is **not** a complete world dataset yet. Current coverage is **1 country, Nepal, with 1,000 unique Instagram location links**, imported on 2027-01-01 from [devsdenepal/navasarga](https://github.com/devsdenepal/navasarga), whose data is published under the MIT license (Copyright (c) 2025 Dev. Gautam Kumar); credit to that project and its author. The source file had 1,904 rows, of which 904 were exact duplicate links, so the import keeps each location once. These rows are places, not only cities, and they are marked in `estado` as imported from the MIT source and **not yet confirmed** in a logged-in Instagram session, unlike the Brazilian rows. Brazil stays in `cidades.csv`, with its denominator of 5,571 cities.
 
 ## License
 
