@@ -2,9 +2,9 @@
 
 [Read in English](README.md)
 
-![Páginas de localização do Instagram das cidades do Brasil: 1.052 de 5.571 cidades localizadas e confirmadas](docs/img/cover.png)
+![Páginas de localização do Instagram das cidades do Brasil: 1.090 de 5.571 cidades localizadas e confirmadas](docs/img/cover.png)
 
-A página de localização do Instagram de cada cidade brasileira, cidade por cidade: **1.052 de 5.571 cidades localizadas e confirmadas em 31/12/2026**, com identificador, endereço da página e endereço dos posts recentes (`/recent/`) de cada uma, chaveadas pelo código IBGE.
+A página de localização do Instagram de cada cidade brasileira, cidade por cidade: **1.090 de 5.571 cidades localizadas e confirmadas em 01/01/2027**, com identificador, endereço da página e endereço dos posts recentes (`/recent/`) de cada uma, chaveadas pelo código IBGE.
 
 O denominador é sempre **5.571**: os 5.569 municípios do IBGE, mais Brasília/DF e Fernando de Noronha. As outras **4.519** linhas estão no arquivo como `não localizada` (ainda não localizada) e vão sendo preenchidas em atualizações contínuas, cidades maiores primeiro. Contagem sem denominador não vale nada; aqui toda contagem diz *localizadas de 5.571, em qual data*.
 
@@ -25,18 +25,18 @@ Brasília, DF     https://www.instagram.com/explore/locations/112060958820146/re
 
 | Estado (`estado`) | Linhas | Significado |
 |---|---:|---|
-| `localizada` | 1.052 | página de localização achada **e confirmada** como categoria **Cidade**, nome e estado conferidos |
+| `localizada` | 1.090 | página de localização achada **e confirmada** como categoria **Cidade**, nome e estado conferidos |
 | `não localizada` | 4.519 | ainda não achada e confirmada — nunca "não existe", nunca um zero inventado |
 
 ## Prévia
 
 | cidade | uf | codigo_ibge | instagram_location_id | slug | posts | estado |
 |---|---|---:|---|---|---|---|
-| Irecê | BA | 2914604 | 236153902 | `irece-bahia-brazil` | 1,3 mi | localizada |
-| Salvador | BA | 2927408 | 111386048885164 | | 21,9 mi | localizada |
-| São Paulo | SP | 3550308 | 112047398814697 | | 110 mi | localizada |
-| Brasília | DF | 5300108 | 112060958820146 | | 13 mi | localizada |
-| Fernando de Noronha | PE | 2605459 | | | | não localizada |
+| Irecê | BA | 104 | 236153902 | `irece-bahia-brazil` | 1,3 mi | localizada |
+| Salvador | BA | 104 | 111386048885164 | | 21,9 mi | localizada |
+| São Paulo | SP | 184 | 112047398814697 | | 110 mi | localizada |
+| Brasília | DF | 1 | 112060958820146 | | 13 mi | localizada |
+| Fernando de Noronha | PE | 58 | | | | não localizada |
 
 Uma linha `não localizada` tem as colunas do Instagram vazias. Vazio significa "não achada e confirmada pelo método abaixo", inclusive cidade cuja busca foi bloqueada naquela rodada. É informação com data (`data_conferencia`), não um buraco na tabela.
 
@@ -89,7 +89,7 @@ with open("cidades.csv", encoding="utf-8") as f:
     cidades = list(csv.DictReader(f))
 
 localizadas = [c for c in cidades if c["estado"] == "localizada"]
-print(len(localizadas), "de", len(cidades))          # 1.052 de 5571, em 2026-12-31
+print(len(localizadas), "de", len(cidades))          # 1.090 de 5571, em 2027-01-01
 
 # toda cidade localizada da Bahia, pronta para coletar, código IBGE como chave
 ba = {c["codigo_ibge"]: c["url_recentes"] for c in localizadas if c["uf"] == "BA"}
@@ -133,7 +133,7 @@ flowchart TD
   F --> G{"Categoria Cidade, e nome<br/>bate com município<br/>e estado?"}
   G -- "não: loja, bairro<br/>ou lugar específico" --> E
   G -- sim --> H["Gravar a linha<br/>id, slug, url,<br/>url_recentes, posts, data"]
-  H --> I["estado = localizada<br/>1.052 de 5.571 em 2026-12-31"]
+  H --> I["estado = localizada<br/>1.090 de 5.571 em 2027-01-01"]
   C --> J{"Bloqueio ou captcha<br/>na busca?"}
   J -- sim --> K["Parar a rodada na hora<br/>nunca resolver captcha<br/>nunca insistir<br/>retentar em rodada posterior"]
   K --> B
@@ -161,32 +161,32 @@ Passo a passo:
 - **Categoria Cidade ou nada.** Lugar específico nomeado como a cidade nunca substitui a página da cidade, mesmo quando é o único resultado da busca.
 - **Todo número carrega denominador e data.** Contagens neste repositório dizem de quantas cidades, e em qual dia foram conferidas.
 
-## Cobertura por estado, 31/12/2026
+## Cobertura por estado, 01/01/2027
 
 Contado do `cidades.csv` publicado, localizadas sobre o total de cidades de cada estado:
 
 | UF | Localizadas | Total | UF | Localizadas | Total |
 |---|---:|---:|---|---:|---:|
 | AC | 5 | 22 | PB | 19 | 223 |
-| AL | 31 | 102 | PE | 54 | 185 |
-| AM | 20 | 62 | PI | 14 | 224 |
-| AP | 3 | 16 | PR | 55 | 399 |
-| BA | 101 | 417 | RJ | 48 | 92 |
-| CE | 57 | 184 | RN | 16 | 167 |
-| DF | 1 | 1 | RO | 10 | 52 |
+| AL | 31 | 102 | PE | 58 | 185 |
+| AM | 21 | 62 | PI | 15 | 224 |
+| AP | 3 | 16 | PR | 59 | 399 |
+| BA | 104 | 417 | RJ | 48 | 92 |
+| CE | 57 | 184 | RN | 17 | 167 |
+| DF | 1 | 1 | RO | 11 | 52 |
 | ES | 18 | 78 | RR | 2 | 15 |
-| GO | 40 | 246 | RS | 62 | 497 |
-| MA | 42 | 217 | SC | 45 | 295 |
-| MG | 107 | 853 | SE | 12 | 75 |
-| MS | 14 | 79 | SP | 180 | 645 |
-| MT | 21 | 142 | TO | 6 | 139 |
-| PA | 69 | 144 | **Brasil** | **1.052** | **5.571** |
+| GO | 42 | 246 | RS | 66 | 497 |
+| MA | 45 | 217 | SC | 47 | 295 |
+| MG | 111 | 853 | SE | 13 | 75 |
+| MS | 15 | 79 | SP | 184 | 645 |
+| MT | 21 | 142 | TO | 7 | 139 |
+| PA | 70 | 144 | **Brasil** | **1.090** | **5.571** |
 
 Capitais e cidades maiores entraram primeiro, então estado com capital grande tende a ter cobertura proporcional maior nesta fase. A fila continua por população até fechar as 5.571.
 
 ## Limites
 
-- **A lista está incompleta:** 1.052 de 5.571 em 31/12/2026 (18,9%), crescendo em atualizações contínuas. Usar hoje é usar as cidades maiores primeiro, não 18,9% aleatórios.
+- **A lista está incompleta:** 1.090 de 5.571 em 01/01/2027 (19,5%), crescendo em atualizações contínuas. Usar hoje é usar as cidades maiores primeiro, não 19,5% aleatórios.
 - **`não localizada` não é "não existe".** É "ainda não achada e confirmada pelo método acima", inclusive cidade cuja busca foi bloqueada naquela rodada.
 - **Contagem de posts é foto do momento.** `posts` é o número mostrado na página na data da conferência, no formato da própria página; muda com o tempo e fica vazio onde não foi lido.
 - **O Instagram pode mudar a página.** Renomear, fundir ou remover uma localização é decisão da plataforma; confira o endereço antes de depender dele em produção.
