@@ -2,11 +2,11 @@
 
 [Read in English](README.md)
 
-![Páginas de localização do Instagram das cidades do Brasil: 1.299 de 5.571 cidades localizadas e confirmadas](docs/img/cover.png)
+![Páginas de localização do Instagram das cidades do Brasil: 1.323 de 5.571 cidades localizadas e confirmadas](docs/img/cover.png)
 
-A página de localização do Instagram de cada cidade brasileira, cidade por cidade: **1.299 de 5.571 cidades localizadas e confirmadas em 02/01/2027**, com identificador, endereço da página e endereço dos posts recentes (`/recent/`) de cada uma, chaveadas pelo código IBGE.
+A página de localização do Instagram de cada cidade brasileira, cidade por cidade: **1.323 de 5.571 cidades localizadas e confirmadas em 02/01/2027**, com identificador, endereço da página e endereço dos posts recentes (`/recent/`) de cada uma, chaveadas pelo código IBGE.
 
-O denominador é sempre **5.571**: os 5.569 municípios do IBGE, mais Brasília/DF e Fernando de Noronha. As outras **4.294** linhas estão no arquivo como `não localizada` (ainda não localizada) e vão sendo preenchidas em atualizações contínuas, cidades maiores primeiro. Contagem sem denominador não vale nada; aqui toda contagem diz *localizadas de 5.571, em qual data*.
+O denominador é sempre **5.571**: os 5.569 municípios do IBGE, mais Brasília/DF e Fernando de Noronha. As outras **4.248** linhas estão no arquivo como `não localizada` (ainda não localizada) e vão sendo preenchidas em atualizações contínuas, cidades maiores primeiro. Contagem sem denominador não vale nada; aqui toda contagem diz *localizadas de 5.571, em qual data*.
 
 ```text
 Irecê, BA        https://www.instagram.com/explore/locations/236153902/irece-bahia-brazil/recent/
@@ -26,8 +26,8 @@ Brasília, DF     https://www.instagram.com/explore/locations/112060958820146/re
 
 | Estado (`estado`) | Linhas | Significado |
 |---|---:|---|
-| `localizada` | 1.299 | página de localização achada **e confirmada** como categoria **Cidade**, nome e estado conferidos |
-| `não localizada` | 4.294 | ainda não achada e confirmada — nunca "não existe", nunca um zero inventado |
+| `localizada` | 1.323 | página de localização achada **e confirmada** como categoria **Cidade**, nome e estado conferidos |
+| `não localizada` | 4.248 | ainda não achada e confirmada — nunca "não existe", nunca um zero inventado |
 
 ## Prévia
 
@@ -90,7 +90,7 @@ with open("cidades.csv", encoding="utf-8") as f:
     cidades = list(csv.DictReader(f))
 
 localizadas = [c for c in cidades if c["estado"] == "localizada"]
-print(len(localizadas), "de", len(cidades))          # 1.299 de 5571, em 2027-01-02
+print(len(localizadas), "de", len(cidades))          # 1.323 de 5571, em 2027-01-02
 
 # toda cidade localizada da Bahia, pronta para coletar, código IBGE como chave
 ba = {c["codigo_ibge"]: c["url_recentes"] for c in localizadas if c["uf"] == "BA"}
@@ -134,7 +134,7 @@ flowchart TD
   F --> G{"Categoria Cidade, e nome<br/>bate com município<br/>e estado?"}
   G -- "não: loja, bairro<br/>ou lugar específico" --> E
   G -- sim --> H["Gravar a linha<br/>id, slug, url,<br/>url_recentes, posts, data"]
-  H --> I["estado = localizada<br/>1.299 de 5.571 em 2027-01-02"]
+  H --> I["estado = localizada<br/>1.323 de 5.571 em 2027-01-02"]
   C --> J{"Bloqueio ou captcha<br/>na busca?"}
   J -- sim --> K["Parar a rodada na hora<br/>nunca resolver captcha<br/>nunca insistir<br/>retentar em rodada posterior"]
   K --> B
@@ -181,13 +181,13 @@ Contado do `cidades.csv` publicado, localizadas sobre o total de cidades de cada
 | MG | 136 | 853 | SE | 14 | 75 |
 | MS | 21 | 79 | SP | 201 | 645 |
 | MT | 31 | 142 | TO | 7 | 139 |
-| PA | 85 | 144 | **Brasil** | **1.299** | **5.571** |
+| PA | 85 | 144 | **Brasil** | **1.323** | **5.571** |
 
 Capitais e cidades maiores entraram primeiro, então estado com capital grande tende a ter cobertura proporcional maior nesta fase. A fila continua por população até fechar as 5.571.
 
 ## Limites
 
-- **A lista está incompleta:** 1.299 de 5.571 em 02/01/2027 (23,3%), crescendo em atualizações contínuas. Usar hoje é usar as cidades maiores primeiro, não 23,3% aleatórios.
+- **A lista está incompleta:** 1.323 de 5.571 em 02/01/2027 (23,3%), crescendo em atualizações contínuas. Usar hoje é usar as cidades maiores primeiro, não 23,3% aleatórios.
 - **`não localizada` não é "não existe".** É "ainda não achada e confirmada pelo método acima", inclusive cidade cuja busca foi bloqueada naquela rodada.
 - **Contagem de posts é foto do momento.** `posts` é o número mostrado na página na data da conferência, no formato da própria página; muda com o tempo e fica vazio onde não foi lido.
 - **O Instagram pode mudar a página.** Renomear, fundir ou remover uma localização é decisão da plataforma; confira o endereço antes de depender dele em produção.
