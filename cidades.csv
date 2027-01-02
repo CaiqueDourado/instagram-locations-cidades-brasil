@@ -1,7 +1,7 @@
 cidade,uf,codigo_ibge,instagram_location_id,slug,url,url_recentes,posts,estado,data_conferencia
 Acrelândia,AC,1200013,,,,,,não localizada,2026-12-28
 Assis Brasil,AC,1200054,,,,,,não localizada,2026-12-28
-Brasiléia,AC,1200104,,,,,,não localizada,2026-12-28
+Brasiléia,AC,1200104,221105336,brasileiaac,https://www.instagram.com/explore/locations/221105336/brasileiaac/,https://www.instagram.com/explore/locations/221105336/brasileiaac/recent/,"5,287",localizada,2027-01-02
 Bujari,AC,1200138,,,,,,não localizada,2026-12-28
 Capixaba,AC,1200179,,,,,,não localizada,2026-12-28
 Cruzeiro do Sul,AC,1200203,112154248800057,,https://www.instagram.com/explore/locations/112154248800057/,https://www.instagram.com/explore/locations/112154248800057/recent/,,localizada,2026-12-28
@@ -146,7 +146,7 @@ Coari,AM,1301209,318590085,coari,https://www.instagram.com/explore/locations/318
 Codajás,AM,1301308,,,,,,não localizada,2026-12-28
 Eirunepé,AM,1301407,243125869,eirunepe-am,https://www.instagram.com/explore/locations/243125869/eirunepe-am/,https://www.instagram.com/explore/locations/243125869/eirunepe-am/recent/,"2,961",localizada,2026-12-30
 Envira,AM,1301506,,,,,,não localizada,2026-12-28
-Fonte Boa,AM,1301605,,,,,,não localizada,2026-12-28
+Fonte Boa,AM,1301605,267952755,fonte-boa-amazonas-brasil,https://www.instagram.com/explore/locations/267952755/fonte-boa-amazonas-brasil/,https://www.instagram.com/explore/locations/267952755/fonte-boa-amazonas-brasil/recent/,13.2K,localizada,2027-01-02
 Guajará,AM,1301654,,,,,,não localizada,2026-12-28
 Humaitá,AM,1301704,235778419,humaita---amazonas-brasil,https://www.instagram.com/explore/locations/235778419/humaita---amazonas-brasil/,https://www.instagram.com/explore/locations/235778419/humaita---amazonas-brasil/recent/,32.3K,localizada,2026-12-30
 Ipixuna,AM,1301803,,,,,,não localizada,2026-12-28
@@ -165,7 +165,7 @@ Manicoré,AM,1302702,246870618,manicore-am,https://www.instagram.com/explore/loc
 Maraã,AM,1302801,,,,,,não localizada,2026-12-28
 Maués,AM,1302900,1010392417,maues---amazonas,https://www.instagram.com/explore/locations/1010392417/maues---amazonas/,https://www.instagram.com/explore/locations/1010392417/maues---amazonas/recent/,248,localizada,2026-12-30
 Nhamundá,AM,1303007,,,,,,não localizada,2026-12-28
-Nova Olinda do Norte,AM,1303106,,,,,,não localizada,2026-12-28
+Nova Olinda do Norte,AM,1303106,714816002,nova-olinda-do-norte---amazonas,https://www.instagram.com/explore/locations/714816002/nova-olinda-do-norte---amazonas/,https://www.instagram.com/explore/locations/714816002/nova-olinda-do-norte---amazonas/recent/,12.1K,localizada,2027-01-02
 Novo Airão,AM,1303205,,,,,,não localizada,2026-12-28
 Novo Aripuanã,AM,1303304,,,,,,não localizada,2026-12-28
 Parintins,AM,1303403,105741709460482,parintins,https://www.instagram.com/explore/locations/105741709460482/parintins/,https://www.instagram.com/explore/locations/105741709460482/parintins/recent/,333K,localizada,2026-12-29
@@ -307,7 +307,7 @@ Conceição do Jacuípe,BA,2908507,250601065,conceicao-do-jacuipe,https://www.in
 Conde,BA,2908606,,,,,,não localizada,2026-12-28
 Condeúba,BA,2908705,,,,,,não localizada,2026-12-28
 Contendas do Sincorá,BA,2908804,,,,,,não localizada,2026-12-28
-Coração de Maria,BA,2908903,,,,,,não localizada,2026-12-28
+Coração de Maria,BA,2908903,234453858,coracao-de-maria-ba,https://www.instagram.com/explore/locations/234453858/coracao-de-maria-ba/,https://www.instagram.com/explore/locations/234453858/coracao-de-maria-ba/recent/,777,localizada,2027-01-02
 Cordeiros,BA,2909000,,,,,,não localizada,2026-12-28
 Coribe,BA,2909109,,,,,,não localizada,2026-12-28
 Coronel João Sá,BA,2909208,,,,,,não localizada,2026-12-28
@@ -359,7 +359,7 @@ Ibirapuã,BA,2912806,,,,,,não localizada,2026-12-28
 Ibirataia,BA,2912905,,,,,,não localizada,2026-12-28
 Ibitiara,BA,2913002,,,,,,não localizada,2026-12-28
 Ibititá,BA,2913101,109207392430705,,https://www.instagram.com/explore/locations/109207392430705/,https://www.instagram.com/explore/locations/109207392430705/recent/,,localizada,2026-12-28
-Ibotirama,BA,2913200,,,,,,não localizada,2026-12-28
+Ibotirama,BA,2913200,236647900,ibotirama-bahia-brazil,https://www.instagram.com/explore/locations/236647900/ibotirama-bahia-brazil/,https://www.instagram.com/explore/locations/236647900/ibotirama-bahia-brazil/recent/,228K,localizada,2027-01-02
 Ichu,BA,2913309,,,,,,não localizada,2026-12-28
 Igaporã,BA,2913408,,,,,,não localizada,2026-12-28
 Igrapiúna,BA,2913457,,,,,,não localizada,2026-12-28
@@ -472,7 +472,7 @@ Muniz Ferreira,BA,2922201,,,,,,não localizada,2026-12-28
 Muquém do São Francisco,BA,2922250,,,,,,não localizada,2026-12-28
 Muritiba,BA,2922300,371477009,muritiba-ba,https://www.instagram.com/explore/locations/371477009/muritiba-ba/,https://www.instagram.com/explore/locations/371477009/muritiba-ba/recent/,780,localizada,2027-01-01
 Mutuípe,BA,2922409,,,,,,não localizada,2026-12-28
-Nazaré,BA,2922508,,,,,,não localizada,2026-12-28
+Nazaré,BA,2922508,220159191,nazare-bahia,https://www.instagram.com/explore/locations/220159191/nazare-bahia/,https://www.instagram.com/explore/locations/220159191/nazare-bahia/recent/,92.3K,localizada,2027-01-02
 Nilo Peçanha,BA,2922607,,,,,,não localizada,2026-12-28
 Nordestina,BA,2922656,,,,,,não localizada,2026-12-28
 Nova Canaã,BA,2922706,,,,,,não localizada,2026-12-28
@@ -492,7 +492,7 @@ Palmas de Monte Alto,BA,2923407,,,,,,não localizada,2026-12-28
 Palmeiras,BA,2923506,,,,,,não localizada,2026-12-28
 Paramirim,BA,2923605,,,,,,não localizada,2026-12-28
 Paratinga,BA,2923704,260740884,paratinga,https://www.instagram.com/explore/locations/260740884/paratinga/,https://www.instagram.com/explore/locations/260740884/paratinga/recent/,52.3K,localizada,2027-01-01
-Paripiranga,BA,2923803,,,,,,não localizada,2026-12-28
+Paripiranga,BA,2923803,299636013,paripiranga-ba,https://www.instagram.com/explore/locations/299636013/paripiranga-ba/,https://www.instagram.com/explore/locations/299636013/paripiranga-ba/recent/,"3,438",localizada,2027-01-02
 Pau Brasil,BA,2923902,,,,,,não localizada,2026-12-28
 Paulo Afonso,BA,2924009,234851056,paulo-afonso,https://www.instagram.com/explore/locations/234851056/paulo-afonso/,https://www.instagram.com/explore/locations/234851056/paulo-afonso/recent/,854 mil,localizada,2026-12-28
 Pé de Serra,BA,2924058,,,,,,não localizada,2026-12-28
@@ -715,7 +715,7 @@ Jaguaribe,CE,2306900,,,,,,não localizada,2026-12-31
 Jaguaruana,CE,2307007,51391811,jaguaruana,https://www.instagram.com/explore/locations/51391811/jaguaruana/,https://www.instagram.com/explore/locations/51391811/jaguaruana/recent/,195K,localizada,2026-12-30
 Jardim,CE,2307106,1031971176,jardim-ce,https://www.instagram.com/explore/locations/1031971176/jardim-ce/,https://www.instagram.com/explore/locations/1031971176/jardim-ce/recent/,27,localizada,2027-01-02
 Jati,CE,2307205,,,,,,não localizada,2026-12-28
-Jijoca de Jericoacoara,CE,2307254,,,,,,não localizada,2026-12-28
+Jijoca de Jericoacoara,CE,2307254,235142036,jijoca-de-jericoacoara-ce,https://www.instagram.com/explore/locations/235142036/jijoca-de-jericoacoara-ce/,https://www.instagram.com/explore/locations/235142036/jijoca-de-jericoacoara-ce/recent/,12.3K,localizada,2027-01-02
 Juazeiro do Norte,CE,2307304,124495842551218,,https://www.instagram.com/explore/locations/124495842551218/,https://www.instagram.com/explore/locations/124495842551218/recent/,,localizada,2026-12-28
 Jucás,CE,2307403,,,,,,não localizada,2026-12-28
 Lavras da Mangabeira,CE,2307502,455449856,lavras-da-mangabeira---ce,https://www.instagram.com/explore/locations/455449856/lavras-da-mangabeira---ce/,https://www.instagram.com/explore/locations/455449856/lavras-da-mangabeira---ce/recent/,2.317,localizada,2027-01-01
@@ -770,7 +770,7 @@ Quixadá,CE,2311306,227602234,quixada,https://www.instagram.com/explore/location
 Quixelô,CE,2311355,,,,,,não localizada,2026-12-28
 Quixeramobim,CE,2311405,215296999,quixeramobim-ceara-brazil,https://www.instagram.com/explore/locations/215296999/quixeramobim-ceara-brazil/,https://www.instagram.com/explore/locations/215296999/quixeramobim-ceara-brazil/recent/,688K,localizada,2026-12-30
 Quixeré,CE,2311504,,,,,,não localizada,2026-12-28
-Redenção,CE,2311603,,,,,,não localizada,2026-12-28
+Redenção,CE,2311603,790765603,redencao-ceara,https://www.instagram.com/explore/locations/790765603/redencao-ceara/,https://www.instagram.com/explore/locations/790765603/redencao-ceara/recent/,13K,localizada,2027-01-02
 Reriutaba,CE,2311702,,,,,,não localizada,2026-12-28
 Russas,CE,2311801,122683152,russas,https://www.instagram.com/explore/locations/122683152/russas/,https://www.instagram.com/explore/locations/122683152/russas/recent/,238K,localizada,2026-12-29
 Saboeiro,CE,2311900,,,,,,não localizada,2026-12-28
@@ -888,7 +888,7 @@ Adelândia,GO,5200159,,,,,,não localizada,2026-12-28
 Água Fria de Goiás,GO,5200175,,,,,,não localizada,2026-12-28
 Água Limpa,GO,5200209,,,,,,não localizada,2026-12-28
 Águas Lindas de Goiás,GO,5200258,248777224,aguas-lindas-de-goias,https://www.instagram.com/explore/locations/248777224/aguas-lindas-de-goias/,https://www.instagram.com/explore/locations/248777224/aguas-lindas-de-goias/recent/,1.2M,localizada,2026-12-29
-Alexânia,GO,5200308,,,,,,não localizada,2026-12-28
+Alexânia,GO,5200308,,,,,,não localizada,2027-01-02
 Aloândia,GO,5200506,,,,,,não localizada,2026-12-28
 Alto Horizonte,GO,5200555,,,,,,não localizada,2026-12-28
 Alto Paraíso de Goiás,GO,5200605,,,,,,não localizada,2026-12-28
@@ -1065,7 +1065,7 @@ Petrolina de Goiás,GO,5216809,,,,,,não localizada,2026-12-28
 Pilar de Goiás,GO,5216908,,,,,,não localizada,2026-12-28
 Piracanjuba,GO,5217104,,,,,,não localizada,2026-12-28
 Piranhas,GO,5217203,,,,,,não localizada,2026-12-28
-Pirenópolis,GO,5217302,,,,,,não localizada,2026-12-28
+Pirenópolis,GO,5217302,740660401,pirenopolis-go,https://www.instagram.com/explore/locations/740660401/pirenopolis-go/,https://www.instagram.com/explore/locations/740660401/pirenopolis-go/recent/,57.4K,localizada,2027-01-02
 Pires do Rio,GO,5217401,223438247,pires-do-rio-goias-brazil,https://www.instagram.com/explore/locations/223438247/pires-do-rio-goias-brazil/,https://www.instagram.com/explore/locations/223438247/pires-do-rio-goias-brazil/recent/,254K,localizada,2027-01-01
 Planaltina,GO,5217609,500583748,planaltina-goias,https://www.instagram.com/explore/locations/500583748/planaltina-goias/,https://www.instagram.com/explore/locations/500583748/planaltina-goias/recent/,40.9K,localizada,2026-12-29
 Pontalina,GO,5217708,,,,,,não localizada,2026-12-28
@@ -1299,7 +1299,7 @@ Santo Amaro do Maranhão,MA,2110278,,,,,,não localizada,2026-12-28
 Santo Antônio dos Lopes,MA,2110302,,,,,,não localizada,2026-12-28
 São Benedito do Rio Preto,MA,2110401,,,,,,não localizada,2026-12-28
 São Bento,MA,2110500,753187094,sao-bento-ma,https://www.instagram.com/explore/locations/753187094/sao-bento-ma/,https://www.instagram.com/explore/locations/753187094/sao-bento-ma/recent/,220,localizada,2026-12-30
-São Bernardo,MA,2110609,,,,,,não localizada,2026-12-28
+São Bernardo,MA,2110609,224685115,sao-bernardo-do-maranhao,https://www.instagram.com/explore/locations/224685115/sao-bernardo-do-maranhao/,https://www.instagram.com/explore/locations/224685115/sao-bernardo-do-maranhao/recent/,"5,626",localizada,2027-01-02
 São Domingos do Azeitão,MA,2110658,,,,,,não localizada,2026-12-28
 São Domingos do Maranhão,MA,2110708,247699837,sao-domingos-do-maranhao,https://www.instagram.com/explore/locations/247699837/sao-domingos-do-maranhao/,https://www.instagram.com/explore/locations/247699837/sao-domingos-do-maranhao/recent/,179K,localizada,2026-12-31
 São Félix de Balsas,MA,2110807,,,,,,não localizada,2026-12-28
@@ -1945,7 +1945,7 @@ Piranguinho,MG,3151008,,,,,,não localizada,2026-12-28
 Pirapetinga,MG,3151107,,,,,,não localizada,2026-12-28
 Pirapora,MG,3151206,223840743,pirapora,https://www.instagram.com/explore/locations/223840743/pirapora/,https://www.instagram.com/explore/locations/223840743/pirapora/recent/,217K,localizada,2026-12-30
 Piraúba,MG,3151305,,,,,,não localizada,2026-12-28
-Pitangui,MG,3151404,,,,,,não localizada,2026-12-28
+Pitangui,MG,3151404,236697361,pitangui-mg,https://www.instagram.com/explore/locations/236697361/pitangui-mg/,https://www.instagram.com/explore/locations/236697361/pitangui-mg/recent/,24.4K,localizada,2027-01-02
 Piumhi,MG,3151503,326163069,piumhi---minas-gerais,https://www.instagram.com/explore/locations/326163069/piumhi---minas-gerais/,https://www.instagram.com/explore/locations/326163069/piumhi---minas-gerais/recent/,"1,186",localizada,2026-12-31
 Planura,MG,3151602,,,,,,não localizada,2026-12-28
 Poço Fundo,MG,3151701,,,,,,não localizada,2026-12-28
@@ -2004,7 +2004,7 @@ Rubelita,MG,3156502,,,,,,não localizada,2026-12-28
 Rubim,MG,3156601,,,,,,não localizada,2026-12-28
 Sabará,MG,3156700,1006403537,sabara-mg,https://www.instagram.com/explore/locations/1006403537/sabara-mg/,https://www.instagram.com/explore/locations/1006403537/sabara-mg/recent/,17.1K,localizada,2026-12-29
 Sabinópolis,MG,3156809,,,,,,não localizada,2026-12-28
-Sacramento,MG,3156908,,,,,,não localizada,2026-12-28
+Sacramento,MG,3156908,213089871,sacramento---mg---brasil,https://www.instagram.com/explore/locations/213089871/sacramento---mg---brasil/,https://www.instagram.com/explore/locations/213089871/sacramento---mg---brasil/recent/,49K,localizada,2027-01-02
 Salinas,MG,3157005,845863092,salinas-minas-gerais,https://www.instagram.com/explore/locations/845863092/salinas-minas-gerais/,https://www.instagram.com/explore/locations/845863092/salinas-minas-gerais/recent/,"1,046",localizada,2026-12-30
 Salto da Divisa,MG,3157104,,,,,,não localizada,2026-12-28
 Santa Bárbara,MG,3157203,308675490,santa-barbara---mg,https://www.instagram.com/explore/locations/308675490/santa-barbara---mg/,https://www.instagram.com/explore/locations/308675490/santa-barbara---mg/recent/,2.016,localizada,2027-01-01
@@ -2046,7 +2046,7 @@ Santo Antônio do Aventureiro,MG,3160009,,,,,,não localizada,2026-12-28
 Santo Antônio do Grama,MG,3160108,,,,,,não localizada,2026-12-28
 Santo Antônio do Itambé,MG,3160207,,,,,,não localizada,2026-12-28
 Santo Antônio do Jacinto,MG,3160306,,,,,,não localizada,2026-12-28
-Santo Antônio do Monte,MG,3160405,,,,,,não localizada,2026-12-28
+Santo Antônio do Monte,MG,3160405,249424628,santo-antonio-do-monte-minas-gerais-brazil,https://www.instagram.com/explore/locations/249424628/santo-antonio-do-monte-minas-gerais-brazil/,https://www.instagram.com/explore/locations/249424628/santo-antonio-do-monte-minas-gerais-brazil/recent/,284K,localizada,2027-01-02
 Santo Antônio do Retiro,MG,3160454,,,,,,não localizada,2026-12-28
 Santo Antônio do Rio Abaixo,MG,3160504,,,,,,não localizada,2026-12-28
 Santo Hipólito,MG,3160603,,,,,,não localizada,2026-12-28
@@ -2084,7 +2084,7 @@ São João Evangelista,MG,3162807,,,,,,não localizada,2026-12-28
 São João Nepomuceno,MG,3162906,,,,,,não localizada,2026-12-28
 São Joaquim de Bicas,MG,3162922,226712147,sao-joaquim-de-bicas,https://www.instagram.com/explore/locations/226712147/sao-joaquim-de-bicas/,https://www.instagram.com/explore/locations/226712147/sao-joaquim-de-bicas/recent/,212K,localizada,2026-12-31
 São José da Barra,MG,3162948,,,,,,não localizada,2026-12-28
-São José da Lapa,MG,3162955,,,,,,não localizada,2026-12-28
+São José da Lapa,MG,3162955,886222925,sao-jose-da-lapa,https://www.instagram.com/explore/locations/886222925/sao-jose-da-lapa/,https://www.instagram.com/explore/locations/886222925/sao-jose-da-lapa/recent/,214K,localizada,2027-01-02
 São José da Safira,MG,3163003,,,,,,não localizada,2026-12-28
 São José da Varginha,MG,3163102,,,,,,não localizada,2026-12-28
 São José do Alegre,MG,3163201,,,,,,não localizada,2026-12-28
@@ -2223,7 +2223,7 @@ Chapadão do Sul,MS,5002951,450388621,chapadao-do-sul-ms,https://www.instagram.c
 Corguinho,MS,5003108,,,,,,não localizada,2026-12-28
 Coronel Sapucaia,MS,5003157,,,,,,não localizada,2026-12-28
 Corumbá,MS,5003207,110261707247580,corumba-ms,https://www.instagram.com/explore/locations/110261707247580/corumba-ms/,https://www.instagram.com/explore/locations/110261707247580/corumba-ms/recent/,15.2K,localizada,2026-12-29
-Costa Rica,MS,5003256,,,,,,não localizada,2026-12-28
+Costa Rica,MS,5003256,476280994,costa-rica---ms,https://www.instagram.com/explore/locations/476280994/costa-rica---ms/,https://www.instagram.com/explore/locations/476280994/costa-rica---ms/recent/,"1,241",localizada,2027-01-02
 Coxim,MS,5003306,424878538,coxim-ms,https://www.instagram.com/explore/locations/424878538/coxim-ms/,https://www.instagram.com/explore/locations/424878538/coxim-ms/recent/,141,localizada,2027-01-01
 Deodápolis,MS,5003454,,,,,,não localizada,2026-12-28
 Dois Irmãos do Buriti,MS,5003488,,,,,,não localizada,2026-12-28
@@ -2366,7 +2366,7 @@ Novo Mundo,MT,5106265,,,,,,não localizada,2026-12-28
 Novo Santo Antônio,MT,5106315,,,,,,não localizada,2026-12-28
 Novo São Joaquim,MT,5106281,,,,,,não localizada,2026-12-28
 Paranaíta,MT,5106299,,,,,,não localizada,2026-12-28
-Paranatinga,MT,5106307,,,,,,não localizada,2026-12-28
+Paranatinga,MT,5106307,409207003,paranatinga-mt,https://www.instagram.com/explore/locations/409207003/paranatinga-mt/,https://www.instagram.com/explore/locations/409207003/paranatinga-mt/recent/,57.8K,localizada,2027-01-02
 Pedra Preta,MT,5106372,,,,,,não localizada,2026-12-28
 Peixoto de Azevedo,MT,5106422,235040887,peixoto-de-azevedo,https://www.instagram.com/explore/locations/235040887/peixoto-de-azevedo/,https://www.instagram.com/explore/locations/235040887/peixoto-de-azevedo/recent/,148K,localizada,2026-12-30
 Planalto da Serra,MT,5106455,,,,,,não localizada,2026-12-28
@@ -2457,7 +2457,7 @@ Castanhal,PA,1502400,225544359,castanhal-brazil,https://www.instagram.com/explor
 Chaves,PA,1502509,,,,,,não localizada,2026-12-28
 Colares,PA,1502608,,,,,,não localizada,2026-12-28
 Conceição do Araguaia,PA,1502707,244676046,conceicao-do-araguaia,https://www.instagram.com/explore/locations/244676046/conceicao-do-araguaia/,https://www.instagram.com/explore/locations/244676046/conceicao-do-araguaia/recent/,399K,localizada,2026-12-30
-Concórdia do Pará,PA,1502756,,,,,,não localizada,2026-12-28
+Concórdia do Pará,PA,1502756,234601508,concordia-do-para,https://www.instagram.com/explore/locations/234601508/concordia-do-para/,https://www.instagram.com/explore/locations/234601508/concordia-do-para/recent/,112K,localizada,2027-01-02
 Cumaru do Norte,PA,1502764,,,,,,não localizada,2026-12-28
 Curionópolis,PA,1502772,,,,,,não localizada,2026-12-28
 Curralinho,PA,1502806,567532885,curralinho-para-brazil,https://www.instagram.com/explore/locations/567532885/curralinho-para-brazil/,https://www.instagram.com/explore/locations/567532885/curralinho-para-brazil/recent/,"4,308",localizada,2026-12-31
@@ -2485,7 +2485,7 @@ Mãe do Rio,PA,1504059,235283338,mae-do-rio,https://www.instagram.com/explore/lo
 Magalhães Barata,PA,1504109,,,,,,não localizada,2026-12-28
 Marabá,PA,1504208,112157452128811,,https://www.instagram.com/explore/locations/112157452128811/,https://www.instagram.com/explore/locations/112157452128811/recent/,,localizada,2026-12-28
 Maracanã,PA,1504307,,,,,,não localizada,2026-12-28
-Marapanim,PA,1504406,,,,,,não localizada,2026-12-28
+Marapanim,PA,1504406,1727548690854602,marapanim-a-terra-do-carimbo,https://www.instagram.com/explore/locations/1727548690854602/marapanim-a-terra-do-carimbo/,https://www.instagram.com/explore/locations/1727548690854602/marapanim-a-terra-do-carimbo/recent/,"2,625",localizada,2027-01-02
 Marituba,PA,1504422,112952618716053,marituba,https://www.instagram.com/explore/locations/112952618716053/marituba/,https://www.instagram.com/explore/locations/112952618716053/marituba/recent/,273K,localizada,2026-12-29
 Medicilândia,PA,1504455,126359132,medicilandia,https://www.instagram.com/explore/locations/126359132/medicilandia/,https://www.instagram.com/explore/locations/126359132/medicilandia/recent/,36.3K,localizada,2027-01-02
 Melgaço,PA,1504505,745859192,melgaco-ilha-do-marajo,https://www.instagram.com/explore/locations/745859192/melgaco-ilha-do-marajo/,https://www.instagram.com/explore/locations/745859192/melgaco-ilha-do-marajo/recent/,12.8K,localizada,2027-01-01
@@ -2768,7 +2768,7 @@ Serra Redonda,PB,2515807,,,,,,não localizada,2026-12-28
 Serraria,PB,2515906,,,,,,não localizada,2026-12-28
 Sertãozinho,PB,2515930,,,,,,não localizada,2026-12-28
 Sobrado,PB,2515971,,,,,,não localizada,2026-12-28
-Solânea,PB,2516003,,,,,,não localizada,2026-12-28
+Solânea,PB,2516003,235213481,solanea,https://www.instagram.com/explore/locations/235213481/solanea/,https://www.instagram.com/explore/locations/235213481/solanea/recent/,141K,localizada,2027-01-02
 Soledade,PB,2516102,,,,,,não localizada,2026-12-28
 Sossêgo,PB,2516151,,,,,,não localizada,2026-12-28
 Sousa,PB,2516201,214560448,sousa-paraiba,https://www.instagram.com/explore/locations/214560448/sousa-paraiba/,https://www.instagram.com/explore/locations/214560448/sousa-paraiba/recent/,363K,localizada,2026-12-30
@@ -3034,7 +3034,7 @@ Colônia do Gurguéia,PI,2202752,,,,,,não localizada,2026-12-28
 Colônia do Piauí,PI,2202778,,,,,,não localizada,2026-12-28
 Conceição do Canindé,PI,2202802,,,,,,não localizada,2026-12-28
 Coronel José Dias,PI,2202851,,,,,,não localizada,2026-12-28
-Corrente,PI,2202901,,,,,,não localizada,2026-12-28
+Corrente,PI,2202901,,,,,,não localizada,2027-01-02
 Cristalândia do Piauí,PI,2203008,,,,,,não localizada,2026-12-28
 Cristino Castro,PI,2203107,,,,,,não localizada,2026-12-28
 Curimatá,PI,2203206,,,,,,não localizada,2026-12-28
@@ -3636,8 +3636,8 @@ Mangaratiba,RJ,3302601,215678554,mangaratiba-rj,https://www.instagram.com/explor
 Maricá,RJ,3302700,223950595,marica-rio-de-janeiro,https://www.instagram.com/explore/locations/223950595/marica-rio-de-janeiro/,https://www.instagram.com/explore/locations/223950595/marica-rio-de-janeiro/recent/,1.6M,localizada,2026-12-29
 Mendes,RJ,3302809,,,,,,não localizada,2026-12-28
 Mesquita,RJ,3302858,215489038,mesquita-rio-de-janeiro,https://www.instagram.com/explore/locations/215489038/mesquita-rio-de-janeiro/,https://www.instagram.com/explore/locations/215489038/mesquita-rio-de-janeiro/recent/,976K,localizada,2026-12-29
-Miguel Pereira,RJ,3302908,,,,,,não localizada,2026-12-28
-Miracema,RJ,3303005,,,,,,não localizada,2026-12-28
+Miguel Pereira,RJ,3302908,225574177,miguel-pereira,https://www.instagram.com/explore/locations/225574177/miguel-pereira/,https://www.instagram.com/explore/locations/225574177/miguel-pereira/recent/,507K,localizada,2027-01-02
+Miracema,RJ,3303005,709555907,miracema---rj,https://www.instagram.com/explore/locations/709555907/miracema---rj/,https://www.instagram.com/explore/locations/709555907/miracema---rj/recent/,5965,localizada,2027-01-02
 Natividade,RJ,3303104,,,,,,não localizada,2026-12-28
 Nilópolis,RJ,3303203,480103365,nilopolis-rj,https://www.instagram.com/explore/locations/480103365/nilopolis-rj/,https://www.instagram.com/explore/locations/480103365/nilopolis-rj/recent/,53.5K,localizada,2026-12-29
 Niterói,RJ,3303302,111957382157401,niteroi-rio-de-janeiro-brazil,https://www.instagram.com/explore/locations/111957382157401/niteroi-rio-de-janeiro-brazil/,https://www.instagram.com/explore/locations/111957382157401/niteroi-rio-de-janeiro-brazil/recent/,5 mi,localizada,2026-12-28
@@ -3698,7 +3698,7 @@ Areia Branca,RN,2401107,,,,,,não localizada,2026-12-28
 Arez,RN,2401206,,,,,,não localizada,2026-12-28
 Assú,RN,2400208,236984630,assu-rio-grande-do-norte,https://www.instagram.com/explore/locations/236984630/assu-rio-grande-do-norte/,https://www.instagram.com/explore/locations/236984630/assu-rio-grande-do-norte/recent/,277K,localizada,2026-12-30
 Baía Formosa,RN,2401404,,,,,,não localizada,2026-12-28
-Baraúna,RN,2401453,,,,,,não localizada,2026-12-28
+Baraúna,RN,2401453,,,,,,não localizada,2027-01-02
 Barcelona,RN,2401503,,,,,,não localizada,2026-12-28
 Bento Fernandes,RN,2401602,,,,,,não localizada,2026-12-28
 Bodó,RN,2401651,,,,,,não localizada,2026-12-28
@@ -3730,7 +3730,7 @@ Florânia,RN,2403806,,,,,,não localizada,2026-12-28
 Francisco Dantas,RN,2403905,,,,,,não localizada,2026-12-28
 Frutuoso Gomes,RN,2404002,,,,,,não localizada,2026-12-28
 Galinhos,RN,2404101,,,,,,não localizada,2026-12-28
-Goianinha,RN,2404200,,,,,,não localizada,2026-12-28
+Goianinha,RN,2404200,285714776,goianinha-rn,https://www.instagram.com/explore/locations/285714776/goianinha-rn/,https://www.instagram.com/explore/locations/285714776/goianinha-rn/recent/,54.2K,localizada,2027-01-02
 Governador Dix-Sept Rosado,RN,2404309,,,,,,não localizada,2026-12-28
 Grossos,RN,2404408,,,,,,não localizada,2026-12-28
 Guamaré,RN,2404507,,,,,,não localizada,2026-12-28
@@ -3762,7 +3762,7 @@ Lajes Pintadas,RN,2406809,,,,,,não localizada,2026-12-28
 Lucrécia,RN,2406908,,,,,,não localizada,2026-12-28
 Luís Gomes,RN,2407005,,,,,,não localizada,2026-12-28
 Macaíba,RN,2407104,236934420,macaiba,https://www.instagram.com/explore/locations/236934420/macaiba/,https://www.instagram.com/explore/locations/236934420/macaiba/recent/,169K,localizada,2026-12-29
-Macau,RN,2407203,,,,,,não localizada,2026-12-28
+Macau,RN,2407203,902716005,macau-rio-grande-do-norte,https://www.instagram.com/explore/locations/902716005/macau-rio-grande-do-norte/,https://www.instagram.com/explore/locations/902716005/macau-rio-grande-do-norte/recent/,1029,localizada,2027-01-02
 Major Sales,RN,2407252,,,,,,não localizada,2026-12-28
 Marcelino Vieira,RN,2407302,,,,,,não localizada,2026-12-28
 Martins,RN,2407401,,,,,,não localizada,2026-12-28
@@ -4122,7 +4122,7 @@ Ibirubá,RS,4310009,,,,,,não localizada,2026-12-28
 Igrejinha,RS,4310108,,,,,,não localizada,2026-12-31
 Ijuí,RS,4310207,228871463,ijui,https://www.instagram.com/explore/locations/228871463/ijui/,https://www.instagram.com/explore/locations/228871463/ijui/recent/,538K,localizada,2026-12-30
 Ilópolis,RS,4310306,,,,,,não localizada,2026-12-28
-Imbé,RS,4310330,,,,,,não localizada,2026-12-28
+Imbé,RS,4310330,674411861,imbe---rslitoral,https://www.instagram.com/explore/locations/674411861/imbe---rslitoral/,https://www.instagram.com/explore/locations/674411861/imbe---rslitoral/recent/,60K,localizada,2027-01-02
 Imigrante,RS,4310363,,,,,,não localizada,2026-12-28
 Independência,RS,4310405,,,,,,não localizada,2026-12-28
 Inhacorá,RS,4310413,,,,,,não localizada,2026-12-28
@@ -4460,7 +4460,7 @@ Bom Jardim da Serra,SC,4202503,,,,,,não localizada,2026-12-28
 Bom Jesus,SC,4202537,,,,,,não localizada,2026-12-28
 Bom Jesus do Oeste,SC,4202578,,,,,,não localizada,2026-12-28
 Bom Retiro,SC,4202602,,,,,,não localizada,2026-12-28
-Bombinhas,SC,4202453,,,,,,não localizada,2026-12-28
+Bombinhas,SC,4202453,,,,,,não localizada,2027-01-02
 Botuverá,SC,4202701,,,,,,não localizada,2026-12-28
 Braço do Norte,SC,4202800,227407117,braco-do-norte,https://www.instagram.com/explore/locations/227407117/braco-do-norte/,https://www.instagram.com/explore/locations/227407117/braco-do-norte/recent/,288K,localizada,2026-12-31
 Braço do Trombudo,SC,4202859,,,,,,não localizada,2026-12-28
@@ -4547,7 +4547,7 @@ Itajaí,SC,4208203,236655830,itajai-santa-catarina-brasil,https://www.instagram.
 Itapema,SC,4208302,215063385,itapema-brazil,https://www.instagram.com/explore/locations/215063385/itapema-brazil/,https://www.instagram.com/explore/locations/215063385/itapema-brazil/recent/,1.2M,localizada,2026-12-30
 Itapiranga,SC,4208401,,,,,,não localizada,2026-12-28
 Itapoá,SC,4208450,,,,,,não localizada,2026-12-31
-Ituporanga,SC,4208500,,,,,,não localizada,2026-12-28
+Ituporanga,SC,4208500,2580459,ituporanga,https://www.instagram.com/explore/locations/2580459/ituporanga/,https://www.instagram.com/explore/locations/2580459/ituporanga/recent/,213K,localizada,2027-01-02
 Jaborá,SC,4208609,,,,,,não localizada,2026-12-28
 Jacinto Machado,SC,4208708,,,,,,não localizada,2026-12-28
 Jaguaruna,SC,4208807,,,,,,não localizada,2026-12-28
@@ -4801,7 +4801,7 @@ Altinópolis,SP,3501004,,,,,,não localizada,2026-12-28
 Alto Alegre,SP,3501103,,,,,,não localizada,2026-12-28
 Alumínio,SP,3501152,,,,,,não localizada,2026-12-28
 Álvares Florence,SP,3501202,,,,,,não localizada,2026-12-28
-Álvares Machado,SP,3501301,,,,,,não localizada,2026-12-28
+Álvares Machado,SP,3501301,314738547,alvares-machado-sao-paulo-brazil,https://www.instagram.com/explore/locations/314738547/alvares-machado-sao-paulo-brazil/,https://www.instagram.com/explore/locations/314738547/alvares-machado-sao-paulo-brazil/recent/,160K,localizada,2027-01-02
 Álvaro de Carvalho,SP,3501400,,,,,,não localizada,2026-12-28
 Alvinlândia,SP,3501509,,,,,,não localizada,2026-12-28
 Americana,SP,3501608,446221429,americana---sp,https://www.instagram.com/explore/locations/446221429/americana---sp/,https://www.instagram.com/explore/locations/446221429/americana---sp/recent/,356K,localizada,2026-12-29
@@ -5084,7 +5084,7 @@ Jumirim,SP,3525854,,,,,,não localizada,2026-12-28
 Jundiaí,SP,3525904,132938008,jundiai,https://www.instagram.com/explore/locations/132938008/jundiai/,https://www.instagram.com/explore/locations/132938008/jundiai/recent/,"4,8 mi",localizada,2026-12-28
 Junqueirópolis,SP,3526001,,,,,,não localizada,2026-12-28
 Juquiá,SP,3526100,,,,,,não localizada,2026-12-28
-Juquitiba,SP,3526209,,,,,,não localizada,2026-12-28
+Juquitiba,SP,3526209,259760991,juquitiba--sp,https://www.instagram.com/explore/locations/259760991/juquitiba--sp/,https://www.instagram.com/explore/locations/259760991/juquitiba--sp/recent/,"8,677",localizada,2027-01-02
 Lagoinha,SP,3526308,,,,,,não localizada,2026-12-28
 Laranjal Paulista,SP,3526407,,,,,,não localizada,2026-12-28
 Lavínia,SP,3526506,,,,,,não localizada,2026-12-28
